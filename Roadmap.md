@@ -1,4 +1,4 @@
-This page shows the planned and upcomping features of Socomap
+This page shows the planned and upcomping features of socomap
 
 * Self organizing capabilities 
   * Drop new and unused transmissions after short period
